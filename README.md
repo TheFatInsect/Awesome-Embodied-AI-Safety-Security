@@ -776,6 +776,7 @@ The following Chinese-language expert interviews discuss embodied-AI risk, full-
 ## Related community collections
 
 - [Awesome Embodied Robotics and Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) — broad embodied methods, datasets, simulators, and capability benchmarks.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — bilingual discovery guide with original links for robotics models, datasets, simulators, and evaluation resources.
 - [Awesome Embodied AI Safety](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety) — a broad capability-layer safety catalog and useful cross-check for recent publications.
 
 These collections are discovery aids. Metadata, scope, links, and venue ranks in this repository are checked independently before inclusion.
